@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>TIME IS ART — Luxury Web Development & Digital Experiences</title>
+<meta name="description" content="TIME IS ART — premium web development studio. I craft luxury websites, interactive interfaces and cinematic digital experiences that turn every second into an impression." />
+<meta name="theme-color" content="#050505" />
+<meta name="author" content="TIME IS ART" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="TIME IS ART — Time is the ultimate luxury" />
+<meta property="og:description" content="Premium websites with unique design, precise structure and cinematic animation. Your time starts now." />
+<meta property="og:site_name" content="TIME IS ART" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23050505' stroke='%23c9a227' stroke-width='3'/%3E%3Cpath d='M32 16v17l11 7' fill='none' stroke='%23e8c96a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/sections.css" />
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body class="is-loading">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ INTRO ============ -->
+<div class="preloader" id="preloader">
+  <button class="skip" id="skipIntro" type="button">SKIP INTRO <span aria-hidden="true">→</span></button>
+  <div class="pre-stage">
+    <div class="pre-watch">
+      <div class="watch watch--pre" data-watch>
+        <div class="watch-bezel">
+          <div class="watch-bezel-inner">
+            <div class="watch-dial">
+              <div class="dial-ticks"></div>
+              <div class="dial-logo">TIME IS ART</div>
+              <div class="dial-sub">SWISS DIGITAL</div>
+              <div class="hand hand-hour"></div>
+              <div class="hand hand-minute"></div>
+              <div class="hand hand-second"></div>
+              <div class="hand-cap"></div>
+              <div class="glass"></div>
+            </div>
+          </div>
+        </div>
+        <div class="watch-crown"></div>
+      </div>
+    </div>
+    <div class="pre-title">
+      <span class="pt-1">TIME</span><span class="pt-2">IS ART</span>
+    </div>
+    <div class="pre-line"></div>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#top" aria-label="TIME IS ART — home">
+    <span class="nav-logo-mark" aria-hidden="true"></span>
+    <span class="nav-logo-text">TIME<em>IS ART</em></span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+    <a href="#work">WORK</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+  <a class="nav-cta magnetic" href="#contact">START A PROJECT</a>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-glow"></div>
+      <div class="hero-ring hero-ring--1"></div>
+      <div class="hero-ring hero-ring--2"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-inner">
+      <p class="eyebrow reveal">EST. 2026 · LUXURY WEB STUDIO</p>
+      <h1 class="hero-title">
+        <span class="line reveal">TIME IS THE</span>
+        <span class="line reveal">ULTIMATE <em>LUXURY</em></span>
+      </h1>
+      <p class="hero-sub reveal">I create digital spaces that turn every second into an impression.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn--gold magnetic" href="#work">EXPLORE MY WORK</a>
+        <a class="btn btn--ghost magnetic" href="#contact">LET&rsquo;S CREATE SOMETHING</a>
+      </div>
+    </div>
+
+    <div class="hero-watch-wrap" id="heroWatchWrap">
+      <div class="hero-watch-tilt" id="heroTilt">
+        <div class="watch watch--hero" data-watch id="heroWatch" role="img" aria-label="Interactive luxury watch showing live time">
+          <div class="watch-bezel">
+            <div class="watch-bezel-inner">
+              <div class="watch-dial">
+                <div class="dial-ticks"></div>
+                <div class="dial-logo">TIME IS ART</div>
+                <div class="dial-sub">SWISS DIGITAL</div>
+                <div class="hand hand-hour"></div>
+                <div class="hand hand-minute"></div>
+                <div class="hand hand-second"></div>
+                <div class="hand-cap"></div>
+                <div class="glass"></div>
+                <div class="dial-ripple"></div>
+              </div>
+            </div>
+          </div>
+          <div class="watch-crown"></div>
+        </div>
+      </div>
+      <div class="hero-watch-shadow" aria-hidden="true"></div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>SCROLL</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>TIME IS ART · SWISS PRECISION · DIGITAL CRAFT · MOTION · INTERFACE · EXPERIENCE · </span>
+      <span>TIME IS ART · SWISS PRECISION · DIGITAL CRAFT · MOTION · INTERFACE · EXPERIENCE · </span>
+    </div>
+  </div>
+
+  <!-- ============ WORK ============ -->
+  <section class="section work" id="work">
+    <header class="section-head">
+      <p class="eyebrow reveal">SELECTED WORK</p>
+      <h2 class="section-title reveal">MY <em>MASTERPIECES</em></h2>
+      <p class="section-note reveal">Four worlds, one standard — nothing ordinary.</p>
+    </header>
+
+    <div class="work-grid">
+      <article class="card reveal">
+        <div class="card-art card-art--coffee">
+          <span class="card-index">01</span>
+          <span class="card-tag">HOSPITALITY</span>
+        </div>
+        <div class="card-body">
+          <h3>COFFEE EXPERIENCE</h3>
+          <p>A modern coffee house website — warm textures, ritual storytelling and a menu that feels like a tasting.</p>
+          <a class="link-arrow magnetic" href="#contact" data-project="Coffee Experience">VIEW PROJECT <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-art card-art--watch">
+          <span class="card-index">02</span>
+          <span class="card-tag">RETAIL</span>
+        </div>
+        <div class="card-body">
+          <h3>WATCH ATELIER</h3>
+          <p>A boutique for a watchmaker — sapphire glass reflections, slow reveals and obsessive attention to the dial.</p>
+          <a class="link-arrow magnetic" href="#contact" data-project="Watch Atelier">VIEW PROJECT <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-art card-art--estate">
+          <span class="card-index">03</span>
+          <span class="card-tag">REAL ESTATE</span>
+        </div>
+        <div class="card-body">
+          <h3>LUXURY ESTATE</h3>
+          <p>Elite property showcase — architectural photography rhythm, quiet typography and a private-viewing flow.</p>
+          <a class="link-arrow magnetic" href="#contact" data-project="Luxury Estate">VIEW PROJECT <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-art card-art--auto">
+          <span class="card-index">04</span>
+          <span class="card-tag">AUTOMOTIVE</span>
+        </div>
+        <div class="card-body">
+          <h3>AUTOMOTIVE CLUB</h3>
+          <p>A private car club — carbon textures, cinematic scroll and a members-only atmosphere from the first frame.</p>
+          <a class="link-arrow magnetic" href="#contact" data-project="Automotive Club">VIEW PROJECT <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="about-grid">
+      <div class="about-left">
+        <p class="eyebrow reveal">ABOUT ME</p>
+        <h2 class="section-title section-title--xl reveal">
+          I DON&rsquo;T JUST BUILD WEBSITES.<br />
+          I CREATE <em>EXPERIENCES.</em>
+        </h2>
+      </div>
+      <div class="about-right">
+        <p class="about-text reveal">
+          I build modern websites with distinctive design, considered structure and impressive animation.
+          My job is to turn a business idea into a strong digital presence — one that feels as considered
+          as a fine mechanism and as memorable as a first impression.
+        </p>
+        <ul class="about-stats">
+          <li class="reveal"><strong data-count="7">0</strong><span>YEARS OF CRAFT</span></li>
+          <li class="reveal"><strong data-count="60">0</strong><span>PROJECTS SHIPPED</span></li>
+          <li class="reveal"><strong data-count="100">0</strong><span>PERCENT BESPOKE</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section services" id="services">
+    <header class="section-head">
+      <p class="eyebrow reveal">WHAT I DO</p>
+      <h2 class="section-title reveal">SERVICES</h2>
+    </header>
+    <div class="services-grid">
+      <article class="service reveal">
+        <span class="service-no">01</span>
+        <h3>Website Development</h3>
+        <p>Fast, responsive, SEO-ready websites built on clean code — from concept to launch.</p>
+      </article>
+      <article class="service reveal">
+        <span class="service-no">02</span>
+        <h3>Interface Design</h3>
+        <p>Bespoke UI with strong typography, luxury palettes and pixel-level composition.</p>
+      </article>
+      <article class="service reveal">
+        <span class="service-no">03</span>
+        <h3>Animation &amp; Interactivity</h3>
+        <p>Scroll storytelling, 3D motion, magnetic cursors and transitions that feel cinematic.</p>
+      </article>
+      <article class="service reveal">
+        <span class="service-no">04</span>
+        <h3>Business Landing Pages</h3>
+        <p>Conversion-focused landing pages that present your offer like a flagship product.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FINAL ============ -->
+  <section class="final" id="contact">
+    <div class="final-glow" aria-hidden="true"></div>
+    <p class="eyebrow reveal">THE NEXT SECOND IS YOURS</p>
+    <h2 class="final-title reveal">YOUR TIME<br /><em>STARTS NOW.</em></h2>
+    <p class="final-sub reveal">Have an idea? Let&rsquo;s turn it into something extraordinary.</p>
+    <a class="btn btn--gold btn--big magnetic reveal" href="mailto:hello@timeisart.studio?subject=Project%20inquiry%20—%20TIME%20IS%20ART">CONTACT ME</a>
+    <p class="final-mail reveal"><a href="mailto:hello@timeisart.studio">hello@timeisart.studio</a></p>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© 2026 TIME IS ART</span>
+  <span>DESIGNED &amp; BUILT WITH PRECISION</span>
+  <a href="#top" class="footer-top magnetic">BACK TO TOP ↑</a>
+</footer>
+
+</body>
+</html>
